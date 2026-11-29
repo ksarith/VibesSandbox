@@ -2,8 +2,10 @@
 
 Current-state card, established 2026-11-06 (MAINT-69) under the human's maintenance-log architecture ruling. **Convenience only: the repositories are the authority; on any discrepancy the live repos govern. Verify at bootstrap.**
 
-Last updated: 2026-11-28 (MAINT-161)
+Last updated: 2026-11-29 (MAINT-162)
 ## Heads at last update
+
+- VibesSandbox main — last verified pre-landing head: `43c9b42a` (the 2026-11-29 human upload/rename head, observed-not-acted at the MAINT-162 bootstrap; this pass's bookkeeping lands above it; at the next bootstrap fetch live).
 
 - VibesSandbox main — last verified pre-landing head: `77c93114` (the MAINT-160 Friday bookkeeping head, live-verified at the MAINT-161 bootstrap; this pass's bookkeeping lands above it; at the next bootstrap fetch live).
 
