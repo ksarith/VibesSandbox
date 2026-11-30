@@ -2,8 +2,14 @@
 
 Current-state card, established 2026-11-06 (MAINT-69) under the human's maintenance-log architecture ruling. **Convenience only: the repositories are the authority; on any discrepancy the live repos govern. Verify at bootstrap.**
 
-Last updated: 2026-11-29 (MAINT-162)
+Last updated: 2026-11-30 (MAINT-163)
 ## Heads at last update
+
+- VibesSandbox main — last verified pre-landing head: `2d30b236` (the 2026-11-29 14:00 human upload adding `Skills/Evidence_Extraction_and_Claim_Ledger.md`, observed-not-acted at the MAINT-163 bootstrap; registration spot-check owed at the Tuesday lane; this pass's bookkeeping lands above it; at the next bootstrap fetch live).
+
+- Astroid-miner main — last verified head: `45b4cba` (the 2026-11-29 human movements — rename to `archive/astroid-mining.txt`, upload, `Delete notebooks directory` — observed-not-acted at the MAINT-162/163 bootstraps; re-snapshot trigger assessment owed at the Thursday scope).
+
+- LazarusForge main — last verified head: `bbebe2bd` (the 2026-11-29 human "Delete Archive/Astroid-miner directory" commit — the re-snapshot provenance record home — observed-not-acted at the MAINT-162/163 bootstraps; disposition owed to the human; at the next bootstrap fetch live).
 
 - VibesSandbox main — last verified pre-landing head: `43c9b42a` (the 2026-11-29 human upload/rename head, observed-not-acted at the MAINT-162 bootstrap; this pass's bookkeeping lands above it; at the next bootstrap fetch live).
 
