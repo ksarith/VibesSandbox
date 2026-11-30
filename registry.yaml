@@ -23,7 +23,6 @@ directories:
   Audits: "Verification reports, session status addenda, and audit deposits"
   Maintenance: "STATE.md, MAINT_INDEX.md, per-entry MAINT-*.md records, nested release ZIPs"
   Proposals: "Design proposals and RESET_EVENT design iterations"
-  Astroid-miner-AstroidMinerV0.07: "Working-tree snapshot of AstroidMiner (canonical archive lives in LazarusForge)"
   tools: "validate_sandbox.py and supporting scripts"
   tests: "Structural integrity tests"
 
@@ -52,8 +51,8 @@ key_artifacts:
     role: nested project archive
   - path: Maintenance/idea-generator-2-000.1.zip
     role: nested project archive
-  - path: Astroid-miner-AstroidMinerV0.07/registry.yaml
-    role: nested project registry
+  - path: Maintenance/Astroid-miner-AstroidMinerV0.08.zip
+    role: nested project archive
 
 validation:
   primary: tools/validate_sandbox.py
