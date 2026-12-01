@@ -25,6 +25,7 @@ directories:
   Proposals: "Design proposals and RESET_EVENT design iterations"
   tools: "validate_sandbox.py and supporting scripts"
   tests: "Structural integrity tests"
+  Skills: "Agent skills (human uploads; Constructive_Candor_and_Growth, Dynamo, Evidence_Extraction_and_Claim_Ledger)"
 
 key_artifacts:
   - path: Maintenance/STATE.md
@@ -53,6 +54,12 @@ key_artifacts:
     role: nested project archive
   - path: Maintenance/Astroid-miner-AstroidMinerV0.08.zip
     role: nested project archive
+  - path: Skills/Constructive_Candor_and_Growth.md
+    role: agent skill (renamed from Constructive_Candor_and_Growth-1.md, 2026-11-29)
+  - path: Skills/Dynamo.md
+    role: agent skill (pre-existing; first registered this pass)
+  - path: Skills/Evidence_Extraction_and_Claim_Ledger.md
+    role: agent skill (human upload 2026-11-29)
 
 validation:
   primary: tools/validate_sandbox.py
