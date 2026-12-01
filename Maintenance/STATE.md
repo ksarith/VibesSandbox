@@ -2,8 +2,10 @@
 
 Current-state card, established 2026-11-06 (MAINT-69) under the human's maintenance-log architecture ruling. **Convenience only: the repositories are the authority; on any discrepancy the live repos govern. Verify at bootstrap.**
 
-Last updated: 2026-11-30 (MAINT-164)
+Last updated: 2026-12-01 (MAINT-166; the MAINT-165 owed head/Last-updated advance landed with this pass per its Event (iii) disclosure)
 ## Heads at last update
+
+- VibesSandbox main - last verified pre-landing head: `90e3eda0` (the MAINT-165 Co-Author Notion-management landing, live-verified at the MAINT-166 bootstrap; beneath it the MAINT-164 landing `e743cef1`, also live-verified this bootstrap; both sat above the previously recorded `45bad004` and owed their STATE record - landed with MAINT-166; this pass's bookkeeping lands above `90e3eda0`; at the next bootstrap fetch live).
 
 - VibesSandbox main — last verified pre-landing head: `45bad004` (the MAINT-163 Monday bookkeeping head, live-verified at the MAINT-164 bootstrap; this pass lands above it; at the next bootstrap fetch live).
 
