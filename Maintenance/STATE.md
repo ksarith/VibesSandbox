@@ -1,9 +1,12 @@
+successfully downloaded text file (SHA: 0f609de0fec759f431bb519d56d1a25986b90089)
 # Maintenance STATE — LazarusForge Custodian Line
 
 Current-state card, established 2026-11-06 (MAINT-69) under the human's maintenance-log architecture ruling. **Convenience only: the repositories are the authority; on any discrepancy the live repos govern. Verify at bootstrap.**
 
-Last updated: 2026-12-01 (MAINT-166; the MAINT-165 owed head/Last-updated advance landed with this pass per its Event (iii) disclosure)
+Last updated: 2026-12-02 (MAINT-168; the MAINT-167 owed head/Last-updated advance landed with this pass per its Event (iii) disclosure)
 ## Heads at last update
+
+- VibesSandbox main - last verified pre-landing head: `ee238837` (2026-12-02 human rename "Rename Solution-Scout.md to Solution_Scout.md", live-verified at the MAINT-168 bootstrap; between it and the previously recorded `90e3eda0` sit the MAINT-166 four-commit bookkeeping landing `9a1e0bca`/`b1107199`/`cde18bf8`/`3249bb19` (recorded by MAINT-166's entry), the MAINT-167 landing `d6fb3244` (its index row and STATE advance were owed per its Event (iii) disclosure and landed with this pass), and eight 2026-12-02 human commits 12:10-16:45Z ("Add files via upload" x5, the Architect_Prompt.md move to `workers/`, "Add Solution Scout guidelines and operational framework", the closing rename) - all observed-not-acted; this pass's bookkeeping lands above `ee238837`; at the next bootstrap fetch live).
 
 - VibesSandbox main - last verified pre-landing head: `90e3eda0` (the MAINT-165 Co-Author Notion-management landing, live-verified at the MAINT-166 bootstrap; beneath it the MAINT-164 landing `e743cef1`, also live-verified this bootstrap; both sat above the previously recorded `45bad004` and owed their STATE record - landed with MAINT-166; this pass's bookkeeping lands above `90e3eda0`; at the next bootstrap fetch live).
 
