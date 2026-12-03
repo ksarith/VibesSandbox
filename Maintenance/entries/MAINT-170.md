@@ -27,5 +27,5 @@ Bookkeeping only (standing VS lane): this entry, the MAINT_INDEX.md row + recoun
 
 ## Disclosures
 
-- **Event:** none — zero aborts this pass; no (i)/(ii)/(iii) raised. (Carried observation re-reported, not new: the STATE.md card's head bullets continue to accumulate one per pass — card-model residue, reported not repaired.)
+- **Event:** none — no (i)/(ii)/(iii) raised. Two agent-side tool-call defects at landing time, both caught before any defective push and corrected in-session, no output loss: one invalid-argument call during entry compose, and one stale-blob-SHA push the landing guard rejected (the SHA was re-extracted from a fresh fetch and the content recomposed against it before the retry; the entry/index/state pushes then verified byte-exact post-push). Disclosure style per MAINT-168. (Carried observation re-reported, not new: the STATE.md card's head bullets continue to accumulate one per pass — card-model residue, reported not repaired.)
 - **Non-independence:** same-line Architect/Custodian, disclosed above. Next IDs: MAINT-171 / Intake Log entry 22.
