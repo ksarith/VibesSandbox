@@ -1,12 +1,13 @@
-successfully downloaded text file (SHA: c61f673b48cce62141f31779dd52f0a896101cbb)
+successfully downloaded text file (SHA: 56f78b3e1a2f6308d1c23ebc9d295bcd7230f9a8)successfully downloaded text file (SHA: c61f673b48cce62141f31779dd52f0a896101cbb)
 successfully downloaded text file (SHA: 0f609de0fec759f431bb519d56d1a25986b90089)
 # Maintenance STATE — LazarusForge Custodian Line
 
 Current-state card, established 2026-11-06 (MAINT-69) under the human's maintenance-log architecture ruling. **Convenience only: the repositories are the authority; on any discrepancy the live repos govern. Verify at bootstrap.**
 
-Last updated: 2026-12-03 (MAINT-170; CRC v2 Thursday scope — Astroid-miner review-and-observe pass, bookkeeping only; zero drift, zero aborts)
+Last updated: 2026-12-03 (MAINT-171; Co-Author daily Notion workspace management pass, 15:00 lane — pause ruling honored read-only, Hub EIP-note addendum, zero drift)
 ## Heads at last update
 
+- VibesSandbox main - last verified pre-landing head: `a456b0769bc19abb19a23e5c33cd2327243c43b0` (the MAINT-170 bookkeeping landing, 2026-12-03 08:12Z, live-verified at the MAINT-171 bootstrap; between it and the previously recorded `e4940835` sits only this same MAINT-170 landing; this pass's bookkeeping lands above `a456b076`; at the next bootstrap fetch live).
 - VibesSandbox main - last verified pre-landing head: `e4940835f6f62c2a0946b5966924760c6930d73e` (the MAINT-169 bookkeeping landing, 2026-12-02 21:22Z, live-verified at the MAINT-170 bootstrap; between it and the previously recorded `dff7daf7` sits only this same MAINT-169 landing; this pass's bookkeeping lands above `e4940835`; at the next bootstrap fetch live).
 - VibesSandbox main - last verified pre-landing head: `dff7daf7829ba562e1baf0e5925d743fdca4f961` (the MAINT-168 12:00-lane landing, 2026-12-02 18:50Z, live-verified at the MAINT-169 bootstrap; between it and the previously recorded `ee238837` sit only this same MAINT-168 landing; above it, this landing adds the MAINT-169 bookkeeping commit; the 2026-12-02 human commits 12:10-16:45Z recorded by MAINT-168 stand below `ee238837`, observed-not-acted).
 - VibesSandbox main - last verified pre-landing head: `ee238837` (2026-12-02 human rename "Rename Solution-Scout.md to Solution_Scout.md", live-verified at the MAINT-168 bootstrap; between it and the previously recorded `90e3eda0` sit the MAINT-166 four-commit bookkeeping landing `9a1e0bca`/`b1107199`/`cde18bf8`/`3249bb19` (recorded by MAINT-166's entry), the MAINT-167 landing `d6fb3244` (its index row and STATE advance were owed per its Event (iii) disclosure and landed with this pass), and eight 2026-12-02 human commits 12:10-16:45Z ("Add files via upload" x5, the Architect_Prompt.md move to `workers/`, "Add Solution Scout guidelines and operational framework", the closing rename) - all observed-not-acted; this pass's bookkeeping lands above `ee238837`; at the next bootstrap fetch live).
