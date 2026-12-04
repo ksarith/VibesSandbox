@@ -215,6 +215,7 @@ Established 2026-11-06 by MAINT-69 under the human governing authority's mainten
 | MAINT-171 | entries/ | 2026-12-03 | Co-Author daily Notion workspace management pass, 15:00 lane (pause ruling honored read-only; Hub EIP-note addendum pointing to the Ruling Brief; zero drift; 12-03 Notion edits observed-not-redone) |
 | MAINT-172 | entries/ | 2026-12-04 | CRC v2 Friday scope: VibesSandbox full standing lane (bookkeeping only; five-repo bootstrap zero unrecorded movements; parked recount 8; MAINT_INDEX over the T1 100,000-byte bar reported, split/carry owed to the human; AM re-snapshot trigger NOT fired) |
 | MAINT-173 | entries/ | 2026-12-04 | Co-Author daily signal review (12:00 lane; INTAKE-25 verified zero drift, all seven pins exact; VS/Nexus movement-above-pin observed-not-acted; Nexus archive-zip finding reported read-only per the 12-03 pause ruling; no intake row) |
+| MAINT-174 | entries/ | 2026-12-04 | Co-Author daily Notion workspace management pass, 15:00 lane (pause honored read-only plus one Hub dated pointer to the draft Ruling and Priority Page; INTAKE-26 observed Status New untouched; zero drift) |
 
 ## Count convention
 
@@ -280,3 +281,5 @@ Recounted live this pass (MAINT-172): MAINT-69.md through MAINT-171.md present (
 
 
 Recounted live this pass (MAINT-173): MAINT-69.md through MAINT-172.md present (one hundred four files; pre-landing recount at head `4648730` found 104 files, MAINT-69 through MAINT-172, no gaps).
+
+Recounted live this pass (MAINT-174): MAINT-69.md through MAINT-173.md present (one hundred five files; pre-landing recount at head `539e9f25` found 105 files, MAINT-69 through MAINT-173, no gaps).
