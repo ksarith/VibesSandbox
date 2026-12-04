@@ -1,5 +1,3 @@
-successfully downloaded text file (SHA: a6547498fd5c86c233a0dac94356b89b4a11823c)successfully downloaded text file (SHA: 238c9c7293447682ef9ac66445d578a736ca50e1)
-successfully downloaded text file (SHA: 771ff98224fcad34315020bacbe030e3fecf9ef7)
 # MAINT_INDEX.md — Repo Custodian Maintenance Entry Index
 
 Established 2026-11-06 by MAINT-69 under the human governing authority's maintenance-log architecture ruling (Decision Brief 2026-11-06, VibesSandbox root).
@@ -215,6 +213,7 @@ Established 2026-11-06 by MAINT-69 under the human governing authority's mainten
 | MAINT-169 | entries/ | 2026-12-02 | Co-Author daily Notion workspace management pass (15:00 CT scheduled): survey 10-item time-box (Hub open-items unchanged; Action Pass 2026-12-02 + Scout 2026-12-02 pages verified, already Hub-linked; Decision Metrics title/body call carried; intake/queue lanes untouched); one additive dated verification note landed on the Action Pass page (Section 4 archive zips confirmed live in the public tree at VS `dff7daf7`; Section 3 AM head re-fetched `45b4cba5` unchanged; Scout VS pin `a686266e` verified real, movement-above-pin not drift); live heads LF `bbebe2bd` + AM `45b4cba5` + VS bootstrap `dff7daf7`; zero Notion-claims-vs-repo drift; zero aborts; ratification-owed queue restated (archive exposure #1); 2026-12-02 human VS commits observed-not-acted |
 | MAINT-170 | entries/ | 2026-12-03 | CRC v2 Thursday scope: Astroid-miner review-and-observe pass (re-snapshot trigger NOT fired; AM T1 flags moved to archive/ by the human; bookkeeping only) |
 | MAINT-171 | entries/ | 2026-12-03 | Co-Author daily Notion workspace management pass, 15:00 lane (pause ruling honored read-only; Hub EIP-note addendum pointing to the Ruling Brief; zero drift; 12-03 Notion edits observed-not-redone) |
+| MAINT-172 | entries/ | 2026-12-04 | CRC v2 Friday scope: VibesSandbox full standing lane (bookkeeping only; five-repo bootstrap zero unrecorded movements; parked recount 8; MAINT_INDEX over the T1 100,000-byte bar reported, split/carry owed to the human; AM re-snapshot trigger NOT fired) |
 
 ## Count convention
 
@@ -275,3 +274,5 @@ Recounted live this pass (MAINT-169): MAINT-69.md through MAINT-168.md present (
 Recounted live this pass (MAINT-170): MAINT-69.md through MAINT-169.md present (one hundred one files; pre-landing recount at head `e4940835` found 101 files, MAINT-69 through MAINT-169, no gaps).
 
 Recounted live this pass (MAINT-171): MAINT-69.md through MAINT-170.md present (one hundred two files; pre-landing recount at head `a456b076` found 102 files, MAINT-69 through MAINT-170, no gaps).
+
+Recounted live this pass (MAINT-172): MAINT-69.md through MAINT-171.md present (one hundred three files; pre-landing recount at head `542b5169` found 103 files, MAINT-69 through MAINT-171, no gaps).
