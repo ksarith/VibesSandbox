@@ -214,3 +214,7 @@ Recounted live this pass (MAINT-181): MAINT-69.md through MAINT-180.md present (
 Recounted live this pass (MAINT-182): MAINT-69.md through MAINT-181.md present (one hundred thirteen files; pre-landing recount at head `b82c5a67` found 113 files, MAINT-69 through MAINT-181, no gaps).
 
 | MAINT-182 | entries/ | 2026-12-07 | Co-Author daily Notion workspace management pass (15:00 lane; Workflow v1 control check pass — pause in force, read-only toward intake; register items 7/11 authorizations applied: Hub Three-Fates dated pointer, Decision Metrics ARMED/OFF dated note, Solution Scout 12-06 GOV-007 MAINT-82 routing note; MAINT_INDEX roll executed per ratified register item 6 — rows MAINT-69..171 verbatim to Maintenance/MAINT_INDEX_History.md, nothing deleted, live index ~22KB under the T1 bar; nine repo heads verified, Nexus moved above pin to `8757c405` observed-not-acted; zero intake-row writes; zero events) |
+
+Recounted live this pass (MAINT-183): MAINT-69.md through MAINT-182.md present (one hundred fourteen files; pre-landing recount at head `71cacaa2` found 114 files, MAINT-69 through MAINT-182, no gaps).
+
+| MAINT-183 | entries/ | 2026-12-07 | Human ruling recorded out-of-lane: 2026-12-03 Fleet Agent Intake pause LIFTED by Ksarith (verbatim line on the Workflow v1 callout and register item 2 amendment; verification writes resume, terminal dispositions/reserved set unchanged; original pause callout preserved; two (iii) anchor-format aborts retried clean; zero intake rows touched) |
