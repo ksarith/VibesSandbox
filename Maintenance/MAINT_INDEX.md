@@ -218,3 +218,8 @@ Recounted live this pass (MAINT-182): MAINT-69.md through MAINT-181.md present (
 Recounted live this pass (MAINT-183): MAINT-69.md through MAINT-182.md present (one hundred fourteen files; pre-landing recount at head `71cacaa2` found 114 files, MAINT-69 through MAINT-182, no gaps).
 
 | MAINT-183 | entries/ | 2026-12-07 | Human ruling recorded out-of-lane: 2026-12-03 Fleet Agent Intake pause LIFTED by Ksarith (verbatim line on the Workflow v1 callout and register item 2 amendment; verification writes resume, terminal dispositions/reserved set unchanged; original pause callout preserved; two (iii) anchor-format aborts retried clean; zero intake rows touched) |
+
+
+Recounted live this pass (MAINT-184): MAINT-69.md through MAINT-183.md present (one hundred fifteen files; pre-landing recount at head `efe7e4ec` found 115 files, MAINT-69 through MAINT-183, no gaps).
+
+| MAINT-184 | entries/ | 2026-12-07 | Human ruling recorded: 12:00 signal-review automation collapsed (AUTO-05 RETIRED, runtime task deleted) and Fleet organizer automation created in the same slot (AUTO-07 live, minimal directions, Organizer-role guidance); direction review of Notion/Slack/GitHub performed first; Nexus record commit `307c618f`; other four runtime tasks untouched; zero events |
