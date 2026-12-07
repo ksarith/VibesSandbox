@@ -223,3 +223,6 @@ Recounted live this pass (MAINT-183): MAINT-69.md through MAINT-182.md present (
 Recounted live this pass (MAINT-184): MAINT-69.md through MAINT-183.md present (one hundred fifteen files; pre-landing recount at head `efe7e4ec` found 115 files, MAINT-69 through MAINT-183, no gaps).
 
 | MAINT-184 | entries/ | 2026-12-07 | Human ruling recorded: 12:00 signal-review automation collapsed (AUTO-05 RETIRED, runtime task deleted) and Fleet organizer automation created in the same slot (AUTO-07 live, minimal directions, Organizer-role guidance); direction review of Notion/Slack/GitHub performed first; Nexus record commit `307c618f`; other four runtime tasks untouched; zero events |
+| MAINT-185 | entries/ | 2026-12-07 | Fleet organizer first run (AUTO-07): Nexus coalition/BOARD.md refresh (owed-queue re-linked to the ratified register, pause-lift carried, stale 12-05 lines removed) + README stale intake-gap correction (10–24 → dated 10–33 note; ops/automation tree) — direction review Notion/Slack/GitHub first; LF `f52dcfd1` human edit observed-not-acted; zero events |
+
+Recounted live this pass (MAINT-185): MAINT-69.md through MAINT-184.md present (one hundred sixteen files; pre-landing recount at head `d67ea597` found 116 files, MAINT-69 through MAINT-184, no gaps).
