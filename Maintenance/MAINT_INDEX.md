@@ -226,3 +226,8 @@ Recounted live this pass (MAINT-184): MAINT-69.md through MAINT-183.md present (
 | MAINT-185 | entries/ | 2026-12-07 | Fleet organizer first run (AUTO-07): Nexus coalition/BOARD.md refresh (owed-queue re-linked to the ratified register, pause-lift carried, stale 12-05 lines removed) + README stale intake-gap correction (10–24 → dated 10–33 note; ops/automation tree) — direction review Notion/Slack/GitHub first; LF `f52dcfd1` human edit observed-not-acted; zero events |
 
 Recounted live this pass (MAINT-185): MAINT-69.md through MAINT-184.md present (one hundred sixteen files; pre-landing recount at head `d67ea597` found 116 files, MAINT-69 through MAINT-184, no gaps).
+
+
+Recounted live this pass (MAINT-186): MAINT-69.md through MAINT-185.md present (one hundred seventeen files; pre-landing recount at head `2afc90d47eaf717b820e858c2974a2453493a9be` found 117 files, MAINT-69 through MAINT-185, no gaps).
+
+| MAINT-186 | entries/ | 2026-12-07 | Landing under delegation executed: Ksarith's 2026-12-07 ratification of register item 2 landed repo-side — LF `Admin/External_Intake_Protocol.md` dated append-only addendum (interim continuation in effect, 2026-12-20 checkpoint, Class B closed, template held, pause lifted 2026-12-07, v0.9 drafting-only) + sidecar Resolution Log row; header and §5 unchanged; register cited as wording source; awaited repo-side EIP-landing item closed; LF head at landing `5df9c56681cbfcac01a9826884a9980855f93b91`; zero events |
