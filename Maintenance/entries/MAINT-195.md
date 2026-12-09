@@ -1,4 +1,4 @@
-# MAINT-195 - Co-Author standing pass: Notion / Nexus / Slack / fleet review
+successfully downloaded text file (SHA: 4ca1e8c36a35f3f2c40e5a50934ae770c5790ad9)# MAINT-195 - Co-Author standing pass: Notion / Nexus / Slack / fleet review
 
 **Date:** 2026-12-09. **Seat:** Vibe, Co-Author (standing primary, non-independent, disclosed). **Scope:** scheduled standing pass per the ratified 2026-11-04 Co-Author Mandate (definition of record `Archive/Co_Author_Mandate.md`, as revised by Ksarith 2026-12-09): review Notion, Nexus, Slack, then operate the GitHub fleet with the mandate's authority. Nothing self-advances.
 
@@ -23,6 +23,7 @@
 ## Disclosures
 
 - Event: (iii) harness defect — two Notion `after_content`/`before_content` anchor matches failed against live page text (bold spans stored differently than the fetched rendering); the insert landed at page start on the third attempt. No content was lost or duplicated.
+- Event: (iii) harness defect — the STATE.md paragraph insert landed mid-line (offset drift after in-pass string replacements), caught at post-push fetch and repaired same session (VS `53b7e65c`, plus `6381a2f3` dropping a residual fetch-prefix line); STATE verified clean after repair. Two more (iii)-class events, both same-session repairs, full content preserved.
 - Non-independence: everything verified here about this pass's own edits is same-lineage (T0-equivalent); the Nexus link fix was re-fetched post-push and reads correctly, but a fresh-thread check remains the remedy where constructed independence is needed.
 
 ## Held for Ksarith's word
