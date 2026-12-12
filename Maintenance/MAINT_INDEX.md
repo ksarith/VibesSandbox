@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: d5487f7025ba75db80f5208e0f3690dc85d4a4ad)
 # MAINT_INDEX.md — Repo Custodian Maintenance Entry Index
 
 Established 2026-11-06 by MAINT-69 under the human governing authority's maintenance-log architecture ruling (Decision Brief 2026-11-06, VibesSandbox root).
@@ -293,3 +294,7 @@ Recounted this pass (MAINT-206): live directory count verified: 137 files MAINT-
 | MAINT-207 | entries/ | 2026-12-11 | Fleet organizer fourteenth pass (AUTO-07): direction review (Notion register 12-08 / Hub 12-09 unchanged, Slack quiet since 12-07) found only Ksarith's post-MAINT-206 human commits — Nexus organizer.md revisions `f346190e`+`479acdbd`, Agent-of-Light skill `15dfaad3`+`8871435a` (ruling requirement James → Ksarith), Fleet-Reviewer role `073f4556`, LF mandate revisions `764b60d5`+`8243c237` — all observed-not-acted, no register item executable; Nexus `d3994ced` BOARD.md fourteenth-pass refresh (live organizer.md pointer `479acdbd`, new role/skill named, owed queue unchanged); entries recount live 138 contiguous MAINT-69..206, 139 after; Event: (iii) file-content replay shape (placeholder text, ref-pinned refetch workaround) |
 
 Recounted this pass (MAINT-207): live directory count verified: 138 files MAINT-69..206, contiguous, no gaps, 139 after this landing.
+
+| MAINT-208 | entries/ | 2026-12-12 | Fleet daily repo rotation, CRC v2 Saturday deep-care pass: LazarusForge higher-care scope - bootstrap all five heads matched recorded pins, zero unrecorded movement; entries 139 contiguous MAINT-69..207, no gaps; parked recount 8, same IDs; AP v0.47 live-fetched; Unknowns.md live with GOV-008/PL-002/WW-004 Blocking Watch gates intact; Intake Log recount 22 artifact rows (Admin/ALogs/External_Intake_Protocol_Logs.md); dead-link scan zero real hits; T1 census 14 LF files over the bar (roster unchanged, disposition his); template spot check clean; Astroid-miner trigger NOT fired; standing-lane corrections owed: none, bookkeeping only; Event: (iii) file-content result-shape ambiguity (MAINT-204/206/207 class), worked around |
+
+Recounted this pass (MAINT-208): live directory count verified: 139 files MAINT-69..207, contiguous, no gaps, 140 after this landing.
