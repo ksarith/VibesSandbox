@@ -31,3 +31,7 @@ This entry + MAINT_INDEX row + STATE.md update. Entries recount live at bootstra
 - Event: (iii) one compose-time code defect (a script reference error) caught by the sandbox before any landing; recomposed and re-run.
 - Event: (ii) recurrence: the get_file_contents nested-resource fetch-shape variance class (known since MAINT-191), parsed in-session, nothing lost.
 - Notion and Slack were read-only this pass. Nothing enacted beyond the files above; no proposal executed; the owed queue unchanged.
+
+## Post-landing verification addendum (same session, dated)
+
+Post-push verification at the new heads (Nexus `76ad1cc3`, VS `7a350f86`) confirmed all landings content-level: AUTO-08 merit-test block, AUTO-09 shadow-test block + "Shadow trial results" target, README 9 rows with the archived AUTO-05 pointer and zero dead in-folder links, board note, entry/index/STATE present, entries recount 163 files MAINT-69..231 contiguous, fleet pins unchanged (LF `48987572` / Parlay `7c0fd878` / CE `7d85421f` / AM `45b4cba5`). One verification guard misfired on first pass: the README prompt-link count was hand-set at 8 against the derived value of 6 (AUTO-08/09 rows use underscore filenames, so only AUTO-01..04/06/07 match the dashed pattern); the content was correct and the guard was re-derived before acceptance. Event: (iii) hand-set verification-guard count, caught and re-derived at verification, no data impact (TWGW-003 class).
