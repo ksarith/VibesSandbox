@@ -32,3 +32,7 @@ Event: (iii) one compose-time template-literal syntax abort (escape defect, caug
 ## Report
 
 Tasks done: four-surface review (Notion, Nexus, Slack, fleet heads), stale pending-import note reconciled per the 2026-12-07 stale/contradicted-instruction directive, Automation Directions mirror landed, trail recorded. Escalations: none new — the owed queue stands as recorded on BOARD/Outstanding (AM trigger ruling; DM Step-5 resumption at today's folder run; EIP checkpoint options before 12-20; MAINT_INDEX standing roll; INTAKE-17/18 independent verifier; AM Gate 5 dedicated session; claim-5 row corrections; Parlay option C + log label; register items 1/5/8/10). INTAKE-14's dependency is discharged repo-side; its row-side note and any retirement of the blocked state stay with the sweep and Ksarith (register item 10). Next IDs MAINT-227 / Intake Log per the standing lane.
+
+---
+
+> **Dated addendum (2026-12-17, same session, additive correction):** Work item 4 is superseded in part — after this entry landed, a BOARD.md pass note was added under "Observed, not acted" (Nexus `25a611de` was a no-change push: its insert anchor assumed a blank line after the section heading that the live file does not have; repaired at `3fe537b6` with the event disclosed in the note itself). Event line extended: one in-script TypeError abort (connector result-shape, fetches only, zero writes) and the no-change push + repair above. Full pass shas — Nexus `cf2a54a1`+`c845e655`+`8990003d`+`b1936a28`+`da533fc0`+`25a611de`+`3fe537b6` / VS `5edbe688`+`7e8277cf`.
