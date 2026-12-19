@@ -14,14 +14,16 @@ No-redo: MAINT-227..235 read, not repeated; no intake re-verification of Verifie
 
 ## AUTO-01 — Saturday LazarusForge deep-care pass (PARTIAL, disclosed)
 
-Ran: bootstrap (above); LF freshness checks via INTAKE-58 verification (Routing 2026-11-12, Unknowns v5.81 2026-11-11, Discovery 2026-11-11 — all live-confirmed stale strings, unchanged, reported not repaired); T1 100,000-byte census spot check (VS STATE.md 81,152 bytes, under threshold; LF files not censused this run). Not run: full Tier-2 checklist, MAINT_INDEX/entries no-gaps recount beyond VS entries (done for VS), Intake Log recount, event-tag recurrence read, dead-link class scan, template-conformance spot check, Unknowns.md liveness gating read. Reason: single-session consolidated run, time-boxed; no failures encountered — the unrun steps are owed to the next LF deep-care slot and are listed here rather than silently dropped. No corrections landed in LF (no standing-lane finding met the bar); nothing in CogitoEngine or Astroid-miner touched (Monday/observe lines unchanged).
+Ran: bootstrap (above); LF freshness checks via INTAKE-58 verification (Routing 2026-11-12, Unknowns v5.81 2026-11-11, Discovery 2026-11-11 — all live-confirmed stale strings, unchanged, reported
+ not repaired); T1 100,000-byte census spot check (VS STATE.md ~32.8 KB raw / 32,793 bytes, under threshold; LF files not censused this run; correction: an 81,152-byte figure first composed in-session was a fetch-encoding artifact, self-caught and fixed here before index/state pushes). Not run: full Tier-2 checklist, MAINT_INDEX/entries no-gaps recount beyond VS entries (done for VS), Intake Log recount, event-tag recurrence read, dead-link class scan, template-conformance spot check, Unknowns.md liveness gating read. Reason: single-session consolidated run, time-boxed; no failures encountered — the unrun steps are owed to the next LF deep-care slot and are listed here rather than silently dropped. No corrections landed in LF (no standing-lane finding met the bar); nothing in CogitoEngine or Astroid-miner touched (Monday/observe lines unchanged).
 
 ## AUTO-02 — Intake verification sweep, Steps 1–5
 
 - Step 1 (v2.5 first test, PASSED): database read 2026-12-19T~08:10Z; observed 58 rows = 54 Verified / 4 New; count cross-checked against the live database total (58) — match. INTAKE-57 and INTAKE-58, both created earlier the same day, were read and processed this run; no landed-but-unread row. Read timestamp and counts disclosed per v2.5.
 - Steps 2–3: INTAKE-57 (Grok Fleet Daily Review 2026-12-19, pin 3466a7f2 = live AcquisitionsAnalysis head) verified 12 findings / 0 refuted against live heads (all six fleet heads plus AA head, commit date, tag V0.0.5, README, open-issue count; AuditBot and idea-generator-2 heads not re-fetched, disclosed); INTAKE-58 (Grok LF Integrity Audit 2026-12-19, pin 48987572 = live LF head) verified 6 / 0 (commit-gate claim, three freshness strings, proposals-registry pointer). Verification writes only: Status New -> Verified, counts, dated notes, Last Evaluated 2026-12-19 (pause-lift limits; terminal dispositions untouched).
 - INTAKE-14 / INTAKE-16 remain New (no repository-text claims to verify; last evaluated 2026-12-17; no redundant write made — disclosed).
-- Step 5: executed (not skipped). Decision Metrics control page fetched first (activation governs). Zero proposal-class rows live in either scoped surface (intake: no Proposal ID / Verdict / Risk Class on any of 58 rows; queue: 1 row, Recorded, non-proposal). One dated run line appended to the control page (convergence not evaluable, trend unchanged, no WOULD-PROCEED, nothing executed). The 2026-12-15/16 silent-failure class does not recur: Step 5 ran and is disclosed.
+- Step 5: executed (not skipped). Decision Metrics control page fetched first (activation governs). Zero proposal-class rows live in either scop
+ed surface (intake: no Proposal ID / Verdict / Risk Class on any of 58 rows; queue: 1 row, Recorded, non-proposal). One dated run line appended to the control page (convergence not evaluable, trend unchanged, no WOULD-PROCEED, nothing executed). The 2026-12-15/16 silent-failure class does not recur: Step 5 ran and is disclosed.
 
 ## AUTO-03 / AUTO-06 / AUTO-08 — gated skips
 
@@ -41,7 +43,8 @@ Shadow run appended to Nexus protocols/DecisionMetrics_Enhanced.md ("Shadow tria
 
 ## Direction review
 
-Slack not swept this run (AUTO-03 lane day-off); Notion surfaces read: Workflow v1 (unchanged in substance from the 12-16 fetch), intake database (fresh reads), Decision Metrics control page (only change this run is this run's own line). No new human direction found.
+Slack not swept this run (AUTO-03 lane day-off); Notion surfaces read: Workflow v1 (unchanged in substance from the 12-16 fetch), intake database (fresh reads), Decision Metrics cont
+rol page (only change this run is this run's own line). No new human direction found.
 
 ## Landings
 
