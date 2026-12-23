@@ -1,0 +1,19 @@
+# MAINT-243 — Folder-runner consolidated run (2026-12-23)
+
+Run header: 2026-12-23T~08:20Z / 02:20-03:00 CT slot, executed late same-day. Trigger: manual folder-runner prompt (Ksarith's chat direction "These automations need to be ran — please run to the best of your abilities"); scheduler self-fire remains unattested (manual trigger disclosed, not silent).
+
+SHARED DAILY HEAD SNAPSHOT (live-captured 2026-12-23T~08:00Z): LF `a7418a7f` (2026-12-22T20:01:10Z, human "Fix formatting in Co_Author_Mandate.md"), VS `9cc36182` (pre-landing), Parlay `7c0fd878`, CE `7d85421f`, AM `45b4cba5`, Nexus `3397db10` (pre-landing; Free-Agent Run-5 pass 02:04:29Z). Same-day fleet passes use this snapshot.
+
+Lane results:
+- AUTO-01 (Wednesday Parlay lane): Parlay head unchanged `7c0fd878` since 2026-11-25; live-read only; no new commits, no findings requiring Proposed entries; nothing self-advanced; no writes to Parlay.
+- AUTO-02 (Steps 1-5): Step 1 read 2026-12-23T08:05-08:06Z, 67 rows observed = 63 Verified / 4 New, cross-checked against the live database total (67) — match (v2.5 disclosure satisfied). Step 2 verification (5-row time-box, oldest non-terminal first; INTAKE-14/-16 held New per their human-gated standing): INTAKE-66 (Grok's Fleet Daily Review — 2026-12-23) Verified 10/0 — CE/idea-generator-2/Nexus/LF/VS/AM/Parlay/AuditBot/AcquisitionsAnalysis heads and the idea-generator-2 commit message all match live state at check time ~08:10Z; INTAKE-67 (LazarusForge Integrity Audit — 2026-12-23, created 08:02:38Z, inside this pass's read) Verified 7/0 — four post-d16589e2 commits confirmed via live commit list, Ethical Anchor exact string in Admin/Forge_Audit_Kit.md, Unknowns.md in-file current version 5.81 -- 2026-11-11, Routing Last updated 2026-11-12, Discovery Last updated 2026-11-11 (second pass), Active Disputes parity 1/1 (Auditor_Protocols.md, Governance_Charter.md). Steps 3/4: chat report only; terminal dispositions untouched. Step 5: Run-5 already recorded today (Free-Agent pass ~02:25Z, control page) — no-redo applied; 0 WOULD-PROCEED / 13 HOLD / 8 HUMAN-ONLY / 2 executed / 4 not scored stands; nothing executed.
+- AUTO-03 (Wed slot): Slack swept (#lazarusforge- + fleet terms, ~48h window); last fleet-channel traffic 2026-12-07 — quiet; no digest posted (no genuine signal), no action.
+- AUTO-04: Notion control surfaces (Workflow v1, Decision Metrics control page, intake DB) live-read; no pause/stop directive present (pause-lift green callout current); no material structure/drift item acted on this pass (time-boxed to control surfaces; disclosed, not silently skipped).
+- AUTO-06: Monday gate — skipped (today is Wednesday); disclosed per gate, not a failure.
+- AUTO-07: direction review across Notion/GitHub found no new direction beyond Run-5's already-routed items; no board rewrite this pass (no board-affecting delta; organizer-lane no-redo; disclosed).
+- AUTO-08: weekly gate — skipped (already ran 2026-12-21, this calendar week); disclosed per gate.
+- AUTO-09: gate passed on today's completed Step 5 (Run-5); shadow trial appended to Nexus protocols/DecisionMetrics_Enhanced.md (Nexus landing 6b7b5401, post-push verified); compute-and-record only; nothing executed.
+
+Drift observation (reported, organizer-lane): the 2026-12-23 scheduled slot produced the control-page Run-5 line (02:25Z, Nexus 3397db10) but no VibesSandbox MAINT landing until this pass — a partial-slot recurrence of the 12-22 class; recommend the organizer's next pass record it on Challenges.md.
+
+Intake standing: 67 rows = 65 Verified / 2 New (New = INTAKE-14/-16, human-gated). Entries recount: live directory listing verified 174 files MAINT-69..242, contiguous (numeric-gap probe over the full range), no gaps; 175 after this landing. Nothing executed under the metric; nothing enacted; Events: none (all gate skips disclosed above).
