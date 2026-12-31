@@ -37,3 +37,8 @@ Live heads at bootstrap (2026-12-31 ~08:0xZ, connector list_commits per_page=1):
 - VS this entry + MAINT_INDEX row (MAINT-258) + STATE.md update — one commit. Pre-push guard: MAINT_INDEX and STATE fetched complete (UTF-8 byte lengths 104,648 / 103,514 = directory-listing sizes; the in-sandbox SHA-1 oracle failed its FIPS test vectors and was NOT used — byte-length equality against the live listing is the operative check, per the MAINT-254 correction). Post-push re-read owed below. Entries recount: 188 files contiguous MAINT-69..256 pre-landing (189 after; the MAINT-257 file exists on disk, so 190 files total — see drift finding above).
 
 Nothing enacted; additive + verification writes only; no abort events; veto window open.
+
+
+## Correction line (self-caught, 2026-12-31 ~08:4xZ, additive; no verdict changed)
+
+The first push (`99bf6080`) landed this entry file alone — the composed MAINT_INDEX row and STATE.md block edits were built but not applied to the transported content (a self-inflicted composition defect, caught by this session's own post-push verification step before any downstream pass relied on it). The index row and STATE line landed in the immediately following commit; nothing was rewritten, no record was corrupted, and the drift finding above is unchanged. Disclosed under the Event: (i) candidate convention; non-independent; veto window open.
